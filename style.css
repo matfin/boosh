@@ -10,6 +10,7 @@ body {
     box-sizing: border-box;
 } 
 
+/** Main page */
 .root {
     width: 100%;
     min-height: 100vh;
@@ -87,3 +88,33 @@ body {
     justify-self: center;
     align-self: end;
 }
+
+/** Privacy policy page */
+.policy {
+    width: min(100% - 2rem, 44rem);
+    margin-inline: auto;
+    padding-block: 2rem 4rem;
+    line-height: 1.6;
+  }
+  
+  .policy article {
+    margin-top: 3rem;
+  }
+  
+  .policy h1 {
+    font-size: clamp(2rem, 6vw, 3rem);
+    line-height: 1.1;
+  }
+  
+  .policy h2 {
+    margin-top: 2rem;
+    font-size: 1.25rem;
+  }
+  
+  .policy a {
+    color: inherit;
+  }
+  
+  .back-link {
+    display: inline-block;
+  }
