@@ -84,37 +84,39 @@ body {
 }
 
 .footer {
+    display: flex;
     grid-row: 3;
     justify-self: center;
     align-self: end;
+    gap: 16px;
 }
 
-/** Privacy policy page */
-.policy {
+.page-main {
     width: min(100% - 2rem, 44rem);
     margin-inline: auto;
     padding-block: 2rem 4rem;
     line-height: 1.6;
-  }
-  
-  .policy article {
+}
+
+.page-main article {
     margin-top: 3rem;
-  }
-  
-  .policy h1 {
+}
+
+.page-main h1 {
     font-size: clamp(2rem, 6vw, 3rem);
     line-height: 1.1;
-  }
-  
-  .policy h2 {
+}
+
+.page-main h2 {
     margin-top: 2rem;
     font-size: 1.25rem;
-  }
-  
-  .policy a {
+}
+
+.page-main a {
     color: inherit;
-  }
-  
-  .back-link {
+}
+
+.back-link {
     display: inline-block;
-  }
+}
+

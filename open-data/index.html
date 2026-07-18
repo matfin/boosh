@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Open Data — Boosh</title>
+    <meta
+      name="description"
+      content="Word-list sources, licences, acknowledgements, and open data downloads for the Boosh word puzzle game."
+    >
+    <meta property="og:site_name" content="Boosh">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="en_IE">
+    <meta property="og:url" content="https://getboosh.app/open-data/">
+    <meta property="og:title" content="Open Data — Boosh">
+    <meta
+      property="og:description"
+      content="Word-list sources, licences, acknowledgements, and open data downloads for Boosh."
+    >
+    <meta
+      property="og:image"
+      content="https://getboosh.app/assets/social-preview.png"
+    >
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="canonical" href="https://getboosh.app/open-data/">
+    <link rel="stylesheet" href="../style.css">
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="../assets/favicon-32.png"
+    >
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="../assets/apple-touch-icon.png"
+    >
+  </head>
+
+  <body>
+    <main class="page-main">
+      <a class="back-link" href="../">← Boosh</a>
+
+      <article>
+        <h1>Open Data</h1>
+
+        <p>
+          <strong>Last updated:</strong>
+          <time datetime="2026-07-18">18 July 2026</time>
+        </p>
+
+        <p>
+          Boosh uses word-list data from a number of open-data and
+          community-maintained sources. This page records those sources,
+          acknowledges their creators, and provides applicable licence and
+          download information.
+        </p>
+
+        <h2>Irish word lists</h2>
+
+        <p>
+          The Irish word lists used by Boosh are derived from the
+          <a href="https://github.com/michmech/irish-word-frequency">
+            Irish Word Frequency List
+          </a>
+          created by Michal Boleslav Měchura.
+        </p>
+
+        <p>
+          The original database and Boosh’s derived Irish word lists are made
+          available under the
+          <a href="https://opendatacommons.org/licenses/odbl/1-0/">
+            Open Database License 1.0 (ODbL)
+          </a>.
+        </p>
+
+        <h3>Changes made for Boosh</h3>
+
+        <p>
+          The original data was processed to create word lists suitable for a
+          five-letter word puzzle. The processing included:
+        </p>
+
+        <ul>
+          <li>Normalizing words to Unicode NFC</li>
+          <li>Restricting entries to words containing five Unicode letters</li>
+          <li>Converting entries to lowercase</li>
+          <li>Removing duplicate entries</li>
+          <li>Retaining source frequency information when selecting answers</li>
+          <li>Sorting the resulting files using Irish-language collation</li>
+        </ul>
+
+        <h3>Download</h3>
+
+        <p>
+          A machine-readable copy of the Irish word lists used by Boosh is
+          available free of charge:
+        </p>
+
+        <p>
+          <a
+            href="../downloads/boosh-irish-word-lists-1.0.zip"
+            download
+          >
+            Download the Boosh Irish word lists
+          </a>
+        </p>
+
+        <p>The archive contains:</p>
+
+        <ul>
+          <li><code>accepted.json</code> — words accepted as valid guesses</li>
+          <li><code>answers.json</code> — words eligible to be answers</li>
+          <li><code>README.md</code> — source and processing information</li>
+          <li><code>LICENSE.txt</code> — applicable licence information</li>
+        </ul>
+
+        <p>
+          Contains information from the
+          <a href="https://github.com/michmech/irish-word-frequency">
+            Irish Word Frequency List
+          </a>,
+          which is made available under the
+          <a href="https://opendatacommons.org/licenses/odbl/1-0/">
+            Open Database License 1.0
+          </a>.
+        </p>
+
+        <h2>German word-list acknowledgements</h2>
+
+        <p>
+          The German accepted-guess list is derived from the public-domain
+          <a href="https://sourceforge.net/projects/germandict/">
+            Free German Dictionary
+          </a>
+          and filtered to entries suitable for Boosh.
+        </p>
+
+        <p>
+          The German answer list was ranked using German OpenSubtitles 2018
+          frequency data from the
+          <a href="https://github.com/hermitdave/FrequencyWords">
+            FrequencyWords project
+          </a>.
+          FrequencyWords content is licensed under
+          <a href="https://creativecommons.org/licenses/by-sa/4.0/">
+            Creative Commons Attribution-ShareAlike 4.0
+          </a>.
+        </p>
+
+        <p>
+          The lists were also filtered using the German data from the
+          <a
+            href="https://github.com/LDNOOBW/List-of-Dirty-Naughty-Obscene-and-Otherwise-Bad-Words"
+          >
+            List of Dirty, Naughty, Obscene, and Otherwise Bad Words
+          </a>,
+          which is licensed under
+          <a href="https://creativecommons.org/licenses/by/4.0/">
+            Creative Commons Attribution 4.0
+          </a>.
+        </p>
+
+        <p>
+          The source data was filtered and modified for Boosh. These
+          acknowledgements do not imply that any of the source projects or
+          their contributors endorse Boosh.
+        </p>
+
+        <h2>Scope</h2>
+
+        <p>
+          The licences described on this page apply only to the word-list data
+          identified above. They do not apply to the Boosh application, source
+          code, artwork, branding, or other project materials unless explicitly
+          stated.
+        </p>
+
+        <h2>Contact</h2>
+
+        <p>
+          For questions about Boosh word-list sources, licensing, or open data,
+          contact Matt Finucane at
+          <a href="mailto:me@mattfinucane.com">me@mattfinucane.com</a>.
+        </p>
+      </article>
+    </main>
+  </body>
+</html>
