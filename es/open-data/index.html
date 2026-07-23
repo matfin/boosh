@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Datos abiertos — Boosh</title>
+    <meta
+      name="description"
+      content="Fuentes, licencias, agradecimientos y descargas de datos abiertos de las listas de palabras del juego Boosh."
+    >
+    <meta property="og:site_name" content="Boosh">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_ES">
+    <meta property="og:url" content="https://getboosh.app/es/open-data/">
+    <meta property="og:title" content="Datos abiertos — Boosh">
+    <meta
+      property="og:description"
+      content="Fuentes, licencias, agradecimientos y descargas de datos abiertos de las listas de palabras de Boosh."
+    >
+    <meta
+      property="og:image"
+      content="/assets/social-preview/es.png"
+    >
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="canonical" href="https://getboosh.app/es/open-data/">
+    <link rel="stylesheet" href="/style.css">
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="/assets/favicon-32.png"
+    >
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="/assets/apple-touch-icon.png"
+    >
+  </head>
+
+  <body>
+    <main class="page-main">
+      <a class="back-link" href="../">← Boosh</a>
+
+      <article>
+        <h1>Datos abiertos</h1>
+
+        <p>
+          <strong>Última actualización:</strong>
+          <time datetime="2026-07-18">18 de julio de 2026</time>
+        </p>
+
+        <p>
+          Boosh utiliza datos de listas de palabras procedentes de diversas
+          fuentes de datos abiertos y de fuentes mantenidas por la comunidad.
+          Esta página documenta dichas fuentes, reconoce a sus creadores y
+          proporciona la información de licencia y descarga correspondiente.
+        </p>
+
+        <h2>Listas de palabras en irlandés</h2>
+
+        <p>
+          Las listas de palabras en irlandés que utiliza Boosh se derivan de la
+          <a href="https://github.com/michmech/irish-word-frequency">
+            Irish Word Frequency List
+          </a>
+          creada por Michal Boleslav Měchura.
+        </p>
+
+        <p>
+          La base de datos original y las listas de palabras en irlandés
+          derivadas para Boosh están disponibles bajo la licencia
+          <a href="https://opendatacommons.org/licenses/odbl/1-0/">
+            Licencia de Base de Datos Abierta 1.0 (ODbL)
+          </a>.
+        </p>
+
+        <h3>Cambios realizados para Boosh</h3>
+
+        <p>
+          Los datos originales se procesaron para crear listas de palabras
+          adecuadas para un juego de cinco letras. El procesamiento incluyó:
+        </p>
+
+        <ul>
+          <li>Normalizar las palabras a Unicode NFC</li>
+          <li>Limitar las entradas a palabras de cinco letras Unicode</li>
+          <li>Convertir las entradas a minúsculas</li>
+          <li>Eliminar las entradas duplicadas</li>
+          <li>
+            Conservar la información de frecuencia de la fuente al seleccionar
+            las soluciones
+          </li>
+          <li>
+            Ordenar los archivos resultantes según las reglas de ordenación del
+            irlandés
+          </li>
+        </ul>
+
+        <h3>Descarga</h3>
+
+        <p>
+          Hay disponible gratuitamente una copia en formato legible por
+          máquina de las listas de palabras en irlandés que utiliza Boosh:
+        </p>
+
+        <p>
+          <a
+            href="/downloads/boosh-irish-words-lists-1.0.zip"
+            download
+          >
+            Descargar las listas de palabras en irlandés de Boosh
+          </a>
+        </p>
+
+        <p>El archivo contiene:</p>
+
+        <ul>
+          <li>
+            <code>accepted.json</code> — palabras aceptadas como intentos
+            válidos
+          </li>
+          <li>
+            <code>answers.json</code> — palabras que pueden ser soluciones
+          </li>
+          <li>
+            <code>README.md</code> — información sobre la fuente y el
+            procesamiento
+          </li>
+          <li>
+            <code>LICENSE.txt</code> — información sobre la licencia aplicable
+          </li>
+        </ul>
+
+        <p>
+          Contiene información de la
+          <a href="https://github.com/michmech/irish-word-frequency">
+            Irish Word Frequency List
+          </a>,
+          disponible bajo la
+          <a href="https://opendatacommons.org/licenses/odbl/1-0/">
+            Licencia de Base de Datos Abierta 1.0
+          </a>.
+        </p>
+
+        <h2>Agradecimientos de las listas de palabras en alemán</h2>
+
+        <p>
+          La lista alemana de intentos aceptados se deriva del
+          <a href="https://sourceforge.net/projects/germandict/">
+            Free German Dictionary
+          </a>
+          de dominio público y se ha filtrado para incluir entradas adecuadas
+          para Boosh.
+        </p>
+
+        <p>
+          La lista alemana de soluciones se ordenó utilizando los datos de
+          frecuencia de German OpenSubtitles 2018 del
+          <a href="https://github.com/hermitdave/FrequencyWords">
+            proyecto FrequencyWords
+          </a>.
+          El contenido de FrequencyWords está sujeto a la licencia
+          <a href="https://creativecommons.org/licenses/by-sa/4.0/">
+            Creative Commons Atribución-CompartirIgual 4.0
+          </a>.
+        </p>
+
+        <p>
+          Las listas también se filtraron utilizando los datos en alemán de la
+          <a
+            href="https://github.com/LDNOOBW/List-of-Dirty-Naughty-Obscene-and-Otherwise-Bad-Words"
+          >
+            List of Dirty, Naughty, Obscene, and Otherwise Bad Words
+          </a>,
+          que están sujetos a la licencia
+          <a href="https://creativecommons.org/licenses/by/4.0/">
+            Creative Commons Atribución 4.0
+          </a>.
+        </p>
+
+        <p>
+          Los datos de origen se filtraron y modificaron para Boosh. Estos
+          agradecimientos no implican que ninguno de los proyectos de origen
+          ni sus colaboradores respalden Boosh.
+        </p>
+
+        <h2>Ámbito de aplicación</h2>
+
+        <p>
+          Las licencias descritas en esta página se aplican únicamente a los
+          datos de las listas de palabras indicados anteriormente. No se
+          aplican a la aplicación Boosh, al código fuente, a los elementos
+          gráficos, a la marca ni a otros materiales del proyecto, salvo que se
+          indique expresamente.
+        </p>
+
+        <h2>Contacto</h2>
+
+        <p>
+          Para cualquier pregunta sobre las fuentes de las listas de palabras
+          de Boosh, las licencias o los datos abiertos, ponte en contacto con
+          Matt Finucane en
+          <a href="mailto:me@mattfinucane.com">me@mattfinucane.com</a>.
+        </p>
+      </article>
+    </main>
+  </body>
+</html>
